@@ -7,7 +7,7 @@ CyberSuite IT è un progetto open source nato con l'obiettivo di rendere più ac
 
 Il progetto è rivolto principalmente a studenti, appassionati e utenti che desiderano avvicinarsi al mondo IT attraverso strumenti semplici, dimostrazioni pratiche e contenuti facilmente comprensibili.
 
----
+---https://paypal.me/nessuno186folgore
 
 ## Obiettivi del progetto
 
