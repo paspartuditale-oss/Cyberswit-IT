@@ -91,3 +91,4 @@ Questo progetto è destinato esclusivamente a scopi educativi, informativi e dim
 
 L'autore non incoraggia, supporta o promuove attività illegali o utilizzi impropri degli strumenti e
 
+https://paypal.me/nessuno186folgore
