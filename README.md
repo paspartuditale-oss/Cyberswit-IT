@@ -57,7 +57,7 @@ Puoi provare il progetto direttamente qui:
 
 ## Installazione
 
-Clona il repository:
+Clona il repository:https://paypal.me/nessuno186folgore
 
 ```bash
 git clone https://github.com/paspartutiditale-oss/repository-one.git
